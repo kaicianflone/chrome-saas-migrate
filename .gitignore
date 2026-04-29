@@ -1,0 +1,22 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.env
+.env.local
+
+# Local runtime state (lives in ~/.csm/ but guard here too in case)
+.csm/
+runs/
+
+# Test fixtures that are too large / contain real account data
+test/fixtures/**/real-*
+test/fixtures/**/*.har.gz
+
+# Bun
+bun.lockb.local
+
+# Editor
+.vscode/
+.idea/
+*.swp
